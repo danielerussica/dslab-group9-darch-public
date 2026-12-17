@@ -1,0 +1,38 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Exam material and everything derived from it: never commit.
+# data/ holds PDFs, solutions, answers and grades; items/ holds rendered task pages.
+/data/
+/items/
+*.pdf
+*.zip
+
+# Traces in results/ contain task text, page images or model answers.
+# Only aggregate tables, plots and the generated harness code are tracked.
+/results/**/task-*_run-*.json
+/results/**/notes.md
+/results/**/proposer_log.md
+/results/drawing-only/*/
+
+# Lock files of metaharness/claude_gate.py
+/.runs/
+
+# LaTeX output of baseline.plots and baseline.stats
+/docs/report/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

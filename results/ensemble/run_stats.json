@@ -1,0 +1,35 @@
+{
+  "runs": 3,
+  "exams": [
+    "2010_spring",
+    "2010_summer",
+    "2011_winter",
+    "2011_summer",
+    "2012_winter",
+    "2012_summer",
+    "2013_winter",
+    "2013_summer",
+    "2014_winter",
+    "2014_summer",
+    "2016_winter",
+    "2016_summer",
+    "sd34_2014_winter",
+    "sd34_2014_summer",
+    "sd34_2015_summer",
+    "sd34_2016_winter"
+  ],
+  "still_broken": 0,
+  "conditions": {
+    "mixed-moa": {
+      "task_runs": 213,
+      "answered": 213,
+      "proposal_retries": 30,
+      "proposals_dropped": 6,
+      "proposals_cut_off": 20,
+      "aggregation_retries": 24,
+      "final_cut_off": 1,
+      "calls": 906,
+      "tokens_total": 19510327
+    }
+  }
+}

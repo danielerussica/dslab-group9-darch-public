@@ -1,0 +1,85 @@
+{
+  "val": {
+    "000": {
+      "percent": 32.4,
+      "percent_per_run": [
+        29.2,
+        31.7,
+        36.2
+      ]
+    },
+    "003": {
+      "percent": 28.3,
+      "percent_per_run": [
+        23.6,
+        31.1,
+        30.3
+      ]
+    },
+    "005": {
+      "percent": 34.6,
+      "percent_per_run": [
+        42.1,
+        29.4,
+        32.3
+      ]
+    },
+    "008": {
+      "percent": 29.5,
+      "percent_per_run": [
+        31.5,
+        30.9,
+        26.1
+      ]
+    },
+    "002": {
+      "percent": 32.6,
+      "percent_per_run": [
+        36.3,
+        29.1,
+        32.3
+      ]
+    }
+  },
+  "winner": "005",
+  "test": {
+    "000": {
+      "percent": 26.0,
+      "percent_per_run": [
+        31.2,
+        20.1,
+        26.7
+      ],
+      "per_exam": {
+        "2013_summer": 27.7,
+        "2011_winter": 16.0,
+        "2012_summer": 41.7,
+        "2013_winter": 20.0,
+        "2014_winter": 24.7
+      }
+    },
+    "005": {
+      "percent": 38.4,
+      "percent_per_run": [
+        35.9,
+        34.0,
+        45.3
+      ],
+      "per_exam": {
+        "2013_summer": 36.3,
+        "2011_winter": 34.5,
+        "2012_summer": 39.0,
+        "2013_winter": 42.3,
+        "2014_winter": 39.8
+      }
+    }
+  },
+  "test_lift": {
+    "diff": 12.4,
+    "ci95": [
+      3.4,
+      20.9
+    ],
+    "p_not_better": 0.0026
+  }
+}

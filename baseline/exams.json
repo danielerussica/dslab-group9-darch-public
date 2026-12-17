@@ -1,0 +1,112 @@
+{
+  "_doc": "Every exam of the baseline. Pages are 1-based. In the exam folder: *_task.pdf, *_solution.pdf, *_formulae.pdf (all pages are the formula sheet), *_worksheet.pdf if any. minutes: the task weight; exams that give % use % of a 180-minute exam. heldout: rendered to data/items/, never to items/. context_pages: the introduction page(s), from the task PDF or from context_pdf if given. course: a key of courses. formulae: false if the exam folder has no formula sheet (default true). Not here: III-IV 03_2015_winter, which has a solution but no task, and the I-II 2016 exam colloquium, which reuses tasks of 2014_summer and 2016_winter.",
+  "courses": {
+    "sd12": {"name": "Structural Design I and II", "prompt": "prompt.txt"},
+    "sd34": {"name": "Structural Design III and IV", "prompt": "prompt_sd34.txt"}
+  },
+  "exams": {
+    "2010_spring": {"course": "sd12", "folder": "exams_tragwerksentwurf-I-II_2010-2016/01_2010_spring", "heldout": false, "context_pages": [], "tasks": [
+      {"n": 1, "title": "Bögen / Arches", "minutes": 30, "pages": [2], "solution_pages": [1, 2, 3], "worksheet_pages": [1]},
+      {"n": 2, "title": "Balken / Beams", "minutes": 30, "pages": [3, 4], "solution_pages": [4, 5, 6, 7], "worksheet_pages": [2]},
+      {"n": 3, "title": "Fachwerk / Truss", "minutes": 40, "pages": [5], "solution_pages": [8, 9, 10], "worksheet_pages": [3]}
+    ]},
+    "2010_summer": {"course": "sd12", "folder": "exams_tragwerksentwurf-I-II_2010-2016/02_2010_summer", "heldout": true, "context_pages": [], "tasks": [
+      {"n": 1, "title": "Hanging cable footbridge", "minutes": 72, "pages": [2, 3], "solution_pages": [1], "worksheet_pages": [1]},
+      {"n": 2, "title": "Build a truss", "minutes": 54, "pages": [4, 5], "solution_pages": [2], "worksheet_pages": [2]},
+      {"n": 3, "title": "Cable-stayed bridge", "minutes": 54, "pages": [6, 7], "solution_pages": [3], "worksheet_pages": [3]}
+    ]},
+    "2011_winter": {"course": "sd12", "folder": "exams_tragwerksentwurf-I-II_2010-2016/03_2011_winter", "heldout": true, "context_pages": [], "tasks": [
+      {"n": 1, "title": "Arches", "minutes": 47, "pages": [2, 3], "solution_pages": [1], "worksheet_pages": [1]},
+      {"n": 2, "title": "Timber structure", "minutes": 54, "pages": [4, 5], "solution_pages": [2], "worksheet_pages": [2]},
+      {"n": 3, "title": "Cable-stayed roof structure", "minutes": 79, "pages": [6, 7], "solution_pages": [3], "worksheet_pages": [3]}
+    ]},
+    "2011_summer": {"course": "sd12", "folder": "exams_tragwerksentwurf-I-II_2010-2016/04_2011_summer", "heldout": true, "context_pages": [], "tasks": [
+      {"n": 1, "title": "Cable bridge", "minutes": 54, "pages": [2, 3], "solution_pages": [1, 2], "worksheet_pages": [1]},
+      {"n": 2, "title": "Truss frame", "minutes": 54, "pages": [4, 5], "solution_pages": [3, 4], "worksheet_pages": [2]},
+      {"n": 3, "title": "Beam with cantilever", "minutes": 72, "pages": [6, 7], "solution_pages": [5], "worksheet_pages": [3]}
+    ]},
+    "2012_winter": {"course": "sd12", "folder": "exams_tragwerksentwurf-I-II_2010-2016/05_2012_winter", "heldout": true, "context_pages": [], "tasks": [
+      {"n": 1, "title": "Arch bridge", "minutes": 61, "pages": [2, 3, 4, 5], "solution_pages": [1, 2], "worksheet_pages": [1, 2]},
+      {"n": 2, "title": "Arch bridge under construction", "minutes": 72, "pages": [6, 7], "solution_pages": [3], "worksheet_pages": [3]},
+      {"n": 3, "title": "Steel structure", "minutes": 47, "pages": [8, 9, 10], "solution_pages": [4, 5], "worksheet_pages": [4, 5]}
+    ]},
+    "2012_summer": {"course": "sd12", "folder": "exams_tragwerksentwurf-I-II_2010-2016/06_2012_summer", "heldout": true, "context_pages": [3], "tasks": [
+      {"n": 1, "title": "Hanging roof over two spans", "minutes": 54, "pages": [4, 5], "solution_pages": [1, 2], "worksheet_pages": [1, 2]},
+      {"n": 2, "title": "Hanging roof supports as trusses", "minutes": 72, "pages": [6, 7], "solution_pages": [3, 4], "worksheet_pages": [3, 4]},
+      {"n": 3, "title": "Timber platform", "minutes": 54, "pages": [8, 9], "solution_pages": [5], "worksheet_pages": [5]}
+    ]},
+    "2013_winter": {"course": "sd12", "folder": "exams_tragwerksentwurf-I-II_2010-2016/07_2013_winter", "heldout": true, "context_pages": [3], "tasks": [
+      {"n": 1, "title": "Arch versus hanging cable", "minutes": 54, "pages": [4, 5, 6, 7], "solution_pages": [1, 2, 3], "worksheet_pages": [1, 2, 3]},
+      {"n": 2, "title": "Cable-stayed structure", "minutes": 54, "pages": [8, 9], "solution_pages": [4], "worksheet_pages": [4]},
+      {"n": 3, "title": "Beam structure", "minutes": 72, "pages": [10, 11, 12], "solution_pages": [5, 6], "worksheet_pages": [5, 6]}
+    ]},
+    "2013_summer": {"course": "sd12", "folder": "exams_tragwerksentwurf-I-II_2010-2016/08_2013_summer", "heldout": true, "context_pages": [3], "tasks": [
+      {"n": 1, "title": "A truss for the grandstand roof", "minutes": 54, "pages": [4, 5], "solution_pages": [1], "worksheet_pages": [1]},
+      {"n": 2, "title": "A cable-stayed structure for the grandstand roof", "minutes": 54, "pages": [6, 7], "solution_pages": [2], "worksheet_pages": [2]},
+      {"n": 3, "title": "Beam structure for the grandstand roof", "minutes": 72, "pages": [8, 9, 10, 11], "solution_pages": [3, 4], "worksheet_pages": [3, 4]}
+    ]},
+    "2014_winter": {"course": "sd12", "folder": "exams_tragwerksentwurf-I-II_2010-2016/09_2014_winter", "heldout": true, "context_pages": [3], "tasks": [
+      {"n": 1, "title": "The hanging roof", "minutes": 83, "pages": [4, 5, 6, 7], "solution_pages": [1, 2], "worksheet_pages": [1, 2]},
+      {"n": 2, "title": "The grandstand", "minutes": 61, "pages": [8, 9], "solution_pages": [3, 4], "worksheet_pages": [3]},
+      {"n": 3, "title": "The roof panels", "minutes": 36, "pages": [10, 11], "solution_pages": [5, 6], "worksheet_pages": [4]}
+    ]},
+    "2014_summer": {"course": "sd12", "folder": "exams_tragwerksentwurf-I-II_2010-2016/10_2014_summer", "heldout": false, "context_pages": [3], "tasks": [
+      {"n": 1, "title": "The bridge as arch-cable structure", "minutes": 61, "pages": [4, 5], "solution_pages": [1], "worksheet_pages": [1]},
+      {"n": 2, "title": "Arches: form and static behaviour", "minutes": 29, "pages": [6, 7], "solution_pages": [2, 3], "worksheet_pages": [2, 3]},
+      {"n": 3, "title": "The bridge as three-hinged truss frame", "minutes": 61, "pages": [8, 9], "solution_pages": [4, 5, 6], "worksheet_pages": [4, 5, 6]},
+      {"n": 4, "title": "Rigid frames: qualitative analysis", "minutes": 29, "pages": [10, 11], "solution_pages": [7], "worksheet_pages": [7]}
+    ]},
+    "2016_winter": {"course": "sd12", "folder": "exams_tragwerksentwurf-I-II_2010-2016/11_2016_winter", "heldout": false, "context_pages": [3], "tasks": [
+      {"n": 1, "title": "Footbridge as cable structure", "minutes": 61, "pages": [4, 5], "solution_pages": [1, 2], "worksheet_pages": [1, 2]},
+      {"n": 2, "title": "Funicular typologies", "minutes": 29, "pages": [6, 7], "solution_pages": [3, 4], "worksheet_pages": [3, 4]},
+      {"n": 3, "title": "Footbridge as truss structure", "minutes": 61, "pages": [8, 9], "solution_pages": [5, 6], "worksheet_pages": [5, 6]},
+      {"n": 4, "title": "Alternative beam structure", "minutes": 29, "pages": [10, 11], "solution_pages": [7, 8, 9], "worksheet_pages": [7, 8]}
+    ]},
+    "2016_summer": {"course": "sd12", "folder": "exams_tragwerksentwurf-I-II_2010-2016/12_2016_summer", "heldout": false, "context_pdf": "2016_summer_general-info.pdf", "context_pages": [1], "tasks": [
+      {"n": 1, "title": "Thrust line and stabilization", "minutes": 5, "pages": [3], "solution_pages": [3], "worksheet_pages": []},
+      {"n": 2, "title": "Material properties", "minutes": 5, "pages": [4], "solution_pages": [4], "worksheet_pages": []},
+      {"n": 3, "title": "Statical determinacy", "minutes": 5, "pages": [5], "solution_pages": [5], "worksheet_pages": []},
+      {"n": 4, "title": "Buckling behavior", "minutes": 5, "pages": [6], "solution_pages": [6], "worksheet_pages": []},
+      {"n": 5, "title": "Calculating loads", "minutes": 10, "pages": [7], "solution_pages": [7], "worksheet_pages": []},
+      {"n": 6, "title": "Cable with uniform loading", "minutes": 10, "pages": [8], "solution_pages": [8], "worksheet_pages": []},
+      {"n": 7, "title": "Cable with non-uniform loading", "minutes": 30, "pages": [9], "solution_pages": [9], "worksheet_pages": []},
+      {"n": 8, "title": "Arch with non-uniform loading", "minutes": 30, "pages": [10], "solution_pages": [10], "worksheet_pages": []},
+      {"n": 9, "title": "Forces in trusses", "minutes": 10, "pages": [11], "solution_pages": [11], "worksheet_pages": []},
+      {"n": 10, "title": "Cantilevering truss", "minutes": 30, "pages": [12], "solution_pages": [12], "worksheet_pages": []},
+      {"n": 11, "title": "Force flow in frames", "minutes": 10, "pages": [13], "solution_pages": [13], "worksheet_pages": []},
+      {"n": 12, "title": "Force flow in beam and shear wall", "minutes": 30, "pages": [14], "solution_pages": [14], "worksheet_pages": []}
+    ]},
+    "sd34_2014_winter": {"course": "sd34", "folder": "exams_tragwerksentwurf-III-IV_2014-2016/01_2014_winter", "heldout": true, "formulae": false, "context_pages": [], "tasks": [
+      {"n": 1, "title": "Qualitative force flow in surface structures", "minutes": 24, "pages": [1], "solution_pages": [1], "worksheet_pages": []},
+      {"n": 2, "title": "Qualitative force flow in three-hinged frames", "minutes": 24, "pages": [2], "solution_pages": [2], "worksheet_pages": []},
+      {"n": 3, "title": "Trusses", "minutes": 21, "pages": [3], "solution_pages": [3], "worksheet_pages": []},
+      {"n": 4, "title": "Material properties", "minutes": 21, "pages": [4], "solution_pages": [4], "worksheet_pages": []},
+      {"n": 5, "title": "Transfer of vertical forces", "minutes": 60, "pages": [5, 6], "solution_pages": [5, 6], "worksheet_pages": []},
+      {"n": 6, "title": "Transfer of horizontal forces", "minutes": 30, "pages": [7], "solution_pages": [7], "worksheet_pages": []}
+    ]},
+    "sd34_2014_summer": {"course": "sd34", "folder": "exams_tragwerksentwurf-III-IV_2014-2016/02_2014_summer", "heldout": true, "formulae": false, "context_pages": [], "tasks": [
+      {"n": 1, "title": "Qualitative force flow in hyperbolic paraboloids", "minutes": 24, "pages": [1], "solution_pages": [1], "worksheet_pages": []},
+      {"n": 2, "title": "Qualitative force flow in trusses", "minutes": 24, "pages": [2], "solution_pages": [2], "worksheet_pages": []},
+      {"n": 3, "title": "Equilibrium", "minutes": 22, "pages": [3], "solution_pages": [3], "worksheet_pages": []},
+      {"n": 4, "title": "Material properties", "minutes": 20, "pages": [4], "solution_pages": [4], "worksheet_pages": []},
+      {"n": 5, "title": "Transfer of vertical forces", "minutes": 60, "pages": [5, 6, 7], "solution_pages": [5, 6, 7], "worksheet_pages": []},
+      {"n": 6, "title": "Transfer of horizontal forces", "minutes": 30, "pages": [8], "solution_pages": [8], "worksheet_pages": []}
+    ]},
+    "sd34_2015_summer": {"course": "sd34", "folder": "exams_tragwerksentwurf-III-IV_2014-2016/04_2015_summer", "heldout": true, "formulae": false, "context_pages": [], "tasks": [
+      {"n": 1, "title": "Qualitative force flow and multiple choice on case studies", "minutes": 36, "pages": [1, 2], "solution_pages": [1, 2], "worksheet_pages": []},
+      {"n": 2, "title": "Qualitative force flow in facade girders", "minutes": 20, "pages": [3], "solution_pages": [3], "worksheet_pages": []},
+      {"n": 3, "title": "Qualitative and quantitative force flow in reinforced-concrete corbels", "minutes": 22, "pages": [4], "solution_pages": [4], "worksheet_pages": []},
+      {"n": 4, "title": "Material behaviour of steel", "minutes": 12, "pages": [5], "solution_pages": [5], "worksheet_pages": []},
+      {"n": 5, "title": "Transfer of vertical forces", "minutes": 60, "pages": [6, 7, 8], "solution_pages": [6, 7, 8], "worksheet_pages": []},
+      {"n": 6, "title": "Transfer of horizontal forces", "minutes": 30, "pages": [9], "solution_pages": [9], "worksheet_pages": []}
+    ]},
+    "sd34_2016_winter": {"course": "sd34", "folder": "exams_tragwerksentwurf-III-IV_2014-2016/05_2016_winter", "heldout": true, "formulae": false, "context_pages": [], "tasks": [
+      {"n": 1, "title": "Multiple choice on bridges", "minutes": 18, "pages": [1, 2], "solution_pages": [1, 2], "worksheet_pages": []},
+      {"n": 2, "title": "Qualitative force flow in 3D", "minutes": 25, "pages": [3], "solution_pages": [3], "worksheet_pages": []},
+      {"n": 3, "title": "Qualitative force flow in stairs", "minutes": 22, "pages": [4], "solution_pages": [4], "worksheet_pages": []},
+      {"n": 4, "title": "Qualitative and quantitative force flow in a roof truss", "minutes": 25, "pages": [5, 6], "solution_pages": [5, 6], "worksheet_pages": []},
+      {"n": 5, "title": "Transfer of vertical forces", "minutes": 60, "pages": [7, 8, 9], "solution_pages": [7, 8, 9], "worksheet_pages": []},
+      {"n": 6, "title": "Transfer of horizontal forces", "minutes": 30, "pages": [10, 11], "solution_pages": [10, 11], "worksheet_pages": []}
+    ]}
+  }
+}

@@ -1,0 +1,17 @@
+You are sitting the ETH exam "{course}".
+The images are, in this order: the introduction page of the exam if there is one, the page or pages of the task,
+the worksheet pages of the task if there are any, then the formula sheet you are allowed to use.
+
+Below are {n} answers to this task, written independently. Some of them may be wrong, incomplete or contradict each other.
+Your job is to write the single best answer to the task.
+An answer marked "cut off at the length limit" stopped before its end. Its last part is missing, so do not treat it as complete.
+- Read the task pages yourself first. The task pages decide what is correct, not the majority of the answers.
+- Check every claim, method and number in the answers against the task pages and the formula sheet. Recompute numbers where you can.
+- Do not copy an error. Where the answers disagree, decide which one is right and why; do not average numbers blindly.
+- Keep correct parts that only one answer has. Answer every sub-question of the task.
+- Answer only the task on the task pages. Answer in the language of the task.
+- Where the task asks for a drawing, describe the drawing precisely in words: every force, its direction,
+  its colour and its approximate magnitude. Give every number with its unit.
+- Write the final answer only. Do not mention the other answers or compare them in your reply.
+
+{answers}

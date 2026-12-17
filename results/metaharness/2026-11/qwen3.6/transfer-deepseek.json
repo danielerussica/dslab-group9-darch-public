@@ -1,0 +1,40 @@
+{
+  "model": "qwen3.6",
+  "solver": "deepseek",
+  "winner": "005",
+  "runs": 3,
+  "percent": {
+    "000": 35.0,
+    "005": 37.3
+  },
+  "cutoff_share": {
+    "000": 0.0,
+    "005": 0.009
+  },
+  "request_errors": {
+    "000": 0,
+    "005": 0
+  },
+  "lift_a": {
+    "diff": 12.4,
+    "ci95": [
+      3.4,
+      20.9
+    ]
+  },
+  "lift_b": {
+    "diff": 2.4,
+    "ci95": [
+      -1.8,
+      6.1
+    ]
+  },
+  "a_minus_b": {
+    "diff": 10.0,
+    "ci95": [
+      -0.2,
+      19.3
+    ]
+  },
+  "verdict": "not settled"
+}

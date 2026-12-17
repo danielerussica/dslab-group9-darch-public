@@ -1,0 +1,72 @@
+{
+  "candidate": "005",
+  "model": "qwen3.6",
+  "valid": true,
+  "runs": 3,
+  "percent": 35.3,
+  "percent_per_run": [
+    36.8,
+    33.1,
+    36.1
+  ],
+  "per_exam": {
+    "2016_summer": {
+      "percent": 33.0,
+      "percent_per_run": [
+        30.0,
+        37.8,
+        31.1
+      ],
+      "per_task": {
+        "1": 0.7,
+        "2": 10,
+        "3": 4,
+        "4": 1.3,
+        "5": 10,
+        "6": 3.3,
+        "7": 4.7,
+        "8": 1.3,
+        "9": 3,
+        "10": 2.3,
+        "11": 2,
+        "12": 2.7
+      }
+    },
+    "2016_winter": {
+      "percent": 33.5,
+      "percent_per_run": [
+        43.6,
+        26.6,
+        30.2
+      ],
+      "per_task": {
+        "1": 4.3,
+        "2": 2.7,
+        "3": 3,
+        "4": 2.7
+      }
+    },
+    "2014_summer": {
+      "percent": 39.6,
+      "percent_per_run": [
+        36.9,
+        35.0,
+        46.9
+      ],
+      "per_task": {
+        "1": 5.7,
+        "2": 2.7,
+        "3": 3.3,
+        "4": 3
+      }
+    }
+  },
+  "calls": 217,
+  "tokens_in": 2936468,
+  "tokens_out": 388726,
+  "truncated": 30,
+  "harness_errors": 0,
+  "request_errors": 0,
+  "judge_errors": 0,
+  "garbage": 2
+}
