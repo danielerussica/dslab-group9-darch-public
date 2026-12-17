@@ -31,6 +31,19 @@ Score: percent of points, the mean over 16 exams and 3 runs. 60 % is a pass (gra
 - **Drawing:** models that put a correct text answer on the exam page as a drawing lose 1.6 to 4 of 10 points.
   See [results/drawing-only/measure.md](results/drawing-only/measure.md).
 
+### The drawing agent at work
+
+The agent solves a task by drawing on the page, one tool call at a time. In both videos a blank grid replaces the
+exam page. The previews are sped up; click one for the full video.
+
+**One rollout in our viewer** (GLM 5.3 Flash): the sheet on the left, the thoughts and tool calls on the right.
+
+[![One rollout in the viewer](results/drawing-only/rollout-viewer.gif)](results/drawing-only/rollout-viewer.mp4)
+
+**46 rollouts at once** (GLM 5.3 Flash, one per drawing task). The scores of this run are not in the tables above.
+
+[![A wall of 46 drawing rollouts](results/drawing-only/drawing-wall.gif)](results/drawing-only/drawing-wall.mp4)
+
 **Limits.** The judge is a model and makes mistakes: it gave full marks to some answers that only copy the task or
 refuse it. The exams are public, so they can be in the training data of any model. The benchmark covers structural
 design only, not architecture as a whole.
